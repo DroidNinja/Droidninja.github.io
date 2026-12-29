@@ -28,6 +28,10 @@ The app can be connected to a server that its owner runs. It then sends that ser
 
 Mario’s owner has also connected their own Gmail and Calendar, through a separate sign-in that only works for them. Mario reads recent emails, booking emails and calendar events to make the Today page. It can’t send, change or delete them. Details of those emails and events, including up to 1,500 characters of each recent email, are sent to Claude, an AI service from Anthropic, which chooses what to show, answers questions and writes draft replies.
 
+## Checking for updates
+
+When you tap “Check for update” in Settings, the phone fetches a small file with the latest version number from this website. GitHub hosts the website, so it sees the usual details of a web visit, such as the phone’s IP address. Mario adds only its own name, and nothing about you, your documents or your Google data.
+
 ## What Mario never does
 
 - It doesn’t sell Google data, or use it for advertising or credit checks.
