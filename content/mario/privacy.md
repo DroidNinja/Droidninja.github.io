@@ -14,14 +14,15 @@ For Mario, a personal assistant app for Android made by Arun Sharma. Last update
 ## Google Drive
 
 - **What Mario can reach:** only the files it makes in the Drive of a Google account that you connect (the permission called `drive.file`). It can’t see your other files.
-- **What for:** to back up the documents you keep in Mario’s vault, and to bring them back on a phone that doesn’t have them. Mario also reads the account’s email address, to label the backup on the phone.
-- **What it saves:** a folder called “Mario vault” with a copy of each document and a list of them. The list holds each document’s name, type, person, expiry date and groups, but not its number.
+- **What for:** to back up what you keep in Mario’s vault, and to bring it back on a phone that doesn’t have it. Mario also reads the account’s email address, to label the backup on the phone.
+- **What it saves:** a folder called “Mario vault” with a copy of each document and a list of them. The list holds each document’s name, type, kind of file, person, expiry date and groups, and a mark if an Aadhaar’s number still needs checking. It never holds the number itself.
 - **Where the files go:** straight from the phone to your own Google Drive. They don’t go to Mario’s server or to an AI service.
-- **How they are stored:** as normal files that aren’t locked. Anyone who can open that Google Drive can read them, including any numbers shown on the documents.
+- **How documents are stored:** as normal files that aren’t locked. Anyone who can open that Google Drive can read them, including any numbers shown on the documents.
+- **How passwords are stored:** if you save passwords in the vault and back them up, they go in a separate file. The phone locks that file before it leaves, with a key made from a recovery password that you choose. Mario never uploads the recovery password. Without it, nobody can open the file, including Google and Mario’s maker.
 
 ## The vault and Mario’s server
 
-The app can be connected to a server that its owner runs. It then sends that server each document’s name, type, person and expiry date, but never the files, pages, number field or group names. The server keeps that list and doesn’t give it to an AI service.
+The app can be connected to a server that its owner runs. It then sends that server each document’s name, type, person and expiry date, but never the files, pages, number field or group names, and nothing about saved passwords. The server keeps that list and doesn’t give it to an AI service.
 
 ## Gmail and Google Calendar
 
@@ -38,6 +39,7 @@ Mario’s use and transfer of information received from Google APIs to any other
 ## Keeping and deleting data
 
 - Backup files stay in your Drive until you delete them. When you delete a document in Mario, its Drive copy goes to the trash, which Google empties after 30 days.
+- When you delete a password, the next backup leaves it out. Google Drive may keep earlier versions of the locked file for a while.
 - Details read from Gmail and Calendar are kept on the owner’s own computer. The app also keeps an encrypted copy of recent pages on the phone, so that they open without a connection. Pages older than 30 days are removed from the phone when a newer one is saved.
 - You can end Mario’s access at any time in your [Google Account](https://myaccount.google.com/connections). Files already in your Drive stay there.
 
