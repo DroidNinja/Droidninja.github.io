@@ -9,7 +9,7 @@ build:
 url: "/mario/privacy/"
 ---
 
-For Mario, a personal assistant app for Android made by Arun Sharma. Last updated 29 December 2026.
+For Mario, a personal assistant app for Android made by Arun Sharma. Last updated 30 December 2026.
 
 ## Google Drive
 
@@ -27,6 +27,12 @@ The app can be connected to a server that its owner runs. What you keep in the v
 ## Gmail and Google Calendar
 
 Mario’s owner has also connected their own Gmail and Calendar, through a separate sign-in that only works for them. Mario reads recent emails, booking emails and calendar events to make the Today page. It can’t send, change or delete them. Details of those emails and events, including up to 1,500 characters of each recent email, are sent to Claude, an AI service from Anthropic, which chooses what to show, answers questions and writes draft replies.
+
+## Chat
+
+- **Web search:** Mario searches the web only when you turn on web search for a question or tap “Search the web”. A separate Claude then gets those words and the time in India. It isn’t given your emails, calendar or earlier chat.
+- **What you ask Mario to remember:** it is kept on the server, word for word, and given to Claude with your questions and for the Today page, until you delete it in Settings.
+- **Your questions and Mario’s answers** are kept on the server for up to 30 days, and Claude sees the recent ones. Answers from the web aren’t kept there.
 
 ## Checking for updates
 
