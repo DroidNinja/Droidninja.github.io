@@ -25,7 +25,7 @@ The app can be connected to a server that its owner runs. It then sends that ser
 
 ## Gmail and Google Calendar
 
-Mario’s owner has also connected their own Gmail and Calendar, through a separate sign-in that only works for them. Mario reads recent emails, booking emails and calendar events to make the Today page. It can’t send, change or delete them. Details of those emails and events, including up to 1,500 characters of each recent email, are sent to Claude, an AI service from Anthropic, which chooses what to show, answers questions and writes draft replies.
+Mario’s owner has also connected their own Gmail and Calendar, through separate sign-ins that only work for them. With the first, Mario reads recent emails, booking emails and calendar events to make the Today page. It can’t send, change or delete them. With the second, Mario can only send email. It sends a message only after its owner has approved that exact text and its recipients on the phone, with a fingerprint or PIN. Details of those emails and events, including up to 1,500 characters of each recent email, are sent to Claude, an AI service from Anthropic, which chooses what to show, answers questions and writes draft replies.
 
 ## What Mario never does
 
