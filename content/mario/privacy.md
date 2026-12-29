@@ -16,13 +16,13 @@ For Mario, a personal assistant app for Android made by Arun Sharma. Last update
 - **What Mario can reach:** only the files it makes in the Drive of a Google account that you connect (the permission called `drive.file`). It can’t see your other files.
 - **What for:** to back up what you keep in Mario’s vault, and to bring it back on a phone that doesn’t have it. Mario also reads the account’s email address, to label the backup on the phone.
 - **What it saves:** a folder called “Mario vault” with a copy of each document and a list of them. The list holds each document’s name, type, kind of file, person, expiry date and groups, and a mark if an Aadhaar’s number still needs checking. It never holds the number itself. It also holds what Mario needs to put a document back together: the order of its pages, random file IDs, where the boxes that cover a number go, and whether a number was left out.
-- **Where the files go:** straight from the phone to your own Google Drive. They don’t go to Mario’s server or to an AI service.
+- **Where the files go:** straight from the phone to your own Google Drive. The backup doesn’t go to Mario’s server or to an AI service.
 - **How documents are stored:** as normal files that aren’t locked. Anyone who can open that Google Drive can read them, including any numbers shown on the documents.
 - **How passwords are stored:** if you save passwords in the vault and back them up, they go in a separate file. The phone locks that file before it leaves, with a key made from a recovery password that you choose. Mario never uploads the recovery password. Without it, nobody can open the file, including Google and Mario’s maker.
 
 ## The vault and Mario’s server
 
-The app can be connected to a server that its owner runs. What you keep in the vault, including names and expiry dates of documents and saved passwords, isn’t sent to that server.
+The app can be connected to a server that its owner runs. What you keep in the vault, including names and expiry dates of documents and saved passwords, isn’t sent to that server, except a document that you attach to a chat question yourself.
 
 ## Gmail and Google Calendar
 
@@ -30,9 +30,10 @@ Mario’s owner has also connected their own Gmail and Calendar, through a separ
 
 ## Chat
 
-- **Web search:** Mario searches the web only when you turn on web search for a question or tap “Search the web”. A separate Claude then gets those words and the time in India. It isn’t given your emails, calendar or earlier chat.
+- **Web search:** Mario searches the web only when you turn on web search for a question or tap “Search the web”. A separate Claude then gets those words and the time in India. It isn’t given your emails, calendar, files or earlier chat.
+- **Files you attach:** the whole file, including any numbers on it, goes to Mario’s server and to Claude to answer your question. The server deletes its copy before you get the answer. Anthropic keeps what Claude received for 30 days, or for five years if the owner’s Claude account allows its data to be used to improve Claude. It can’t be called back. ([Anthropic’s rules](https://code.claude.com/docs/en/data-usage))
 - **What you ask Mario to remember:** it is kept on the server, word for word, and given to Claude with your questions and for the Today page, until you delete it in Settings.
-- **Your questions and Mario’s answers** are kept on the server for up to 30 days, and Claude sees the recent ones. Answers from the web aren’t kept there.
+- **Your questions and Mario’s answers** are kept on the server for up to 30 days, and Claude sees the recent ones. “Clear chat” in Settings deletes them from the server. Answers about files and from the web aren’t kept there.
 
 ## Checking for updates
 
