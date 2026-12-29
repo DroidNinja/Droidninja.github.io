@@ -1,0 +1,48 @@
+---
+title: "Privacy policy: Mario"
+date: 2026-12-29
+draft: false
+description: "How the Mario app uses, stores and shares Google data."
+showMetadata: false
+build:
+  list: never
+url: "/mario/privacy/"
+---
+
+For Mario, a personal assistant app for Android made by Arun Sharma. Last updated 29 December 2026.
+
+## Google Drive
+
+- **What Mario can reach:** only the files it makes in the Drive of a Google account that you connect (the permission called `drive.file`). It can’t see your other files.
+- **What for:** to back up the documents you keep in Mario’s vault, and to bring them back on a phone that doesn’t have them. Mario also reads the account’s email address, to label the backup on the phone.
+- **What it saves:** a folder called “Mario vault” with a copy of each document and a list of them. The list holds each document’s name, type, person, expiry date and groups, but not its number.
+- **Where the files go:** straight from the phone to your own Google Drive. They don’t go to Mario’s server or to an AI service.
+- **How they are stored:** as normal files that aren’t locked. Anyone who can open that Google Drive can read them, including any numbers shown on the documents.
+
+## The vault and Mario’s server
+
+The app can be connected to a server that its owner runs. It then sends that server each document’s name, type, person and expiry date, but never the files, pages, number field or group names. The server keeps that list and doesn’t give it to an AI service.
+
+## Gmail and Google Calendar
+
+Mario’s owner has also connected their own Gmail and Calendar, through a separate sign-in that only works for them. Mario reads recent emails, booking emails and calendar events to make the Today page. It can’t send, change or delete them. Details of those emails and events, including up to 1,500 characters of each recent email, are sent to Claude, an AI service from Anthropic, which chooses what to show, answers questions and writes draft replies.
+
+## What Mario never does
+
+- It doesn’t sell Google data, or use it for advertising or credit checks.
+- It doesn’t use Google data to train AI models. Anthropic handles what Claude receives under [its own privacy policy](https://www.anthropic.com/legal/privacy).
+- It shares Google data with nobody, apart from Claude as described above.
+
+Mario’s use and transfer of information received from Google APIs to any other app follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
+## Keeping and deleting data
+
+- Backup files stay in your Drive until you delete them. When you delete a document in Mario, its Drive copy goes to the trash, which Google empties after 30 days.
+- Details read from Gmail and Calendar are kept on the owner’s own computer. The app also keeps an encrypted copy of recent pages on the phone, so that they open without a connection. Pages older than 30 days are removed from the phone when a newer one is saved.
+- You can end Mario’s access at any time in your [Google Account](https://myaccount.google.com/connections). Files already in your Drive stay there.
+
+## Changes and contact
+
+If Mario starts using Google data in a new way, this page changes first. For questions, use the support address that Google shows for Mario on its sign-in screen.
+
+[About Mario](/mario/)
