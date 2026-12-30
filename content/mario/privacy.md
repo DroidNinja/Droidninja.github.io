@@ -28,7 +28,7 @@ The app can be connected to a server that its owner runs. What you keep in the v
 
 Mario’s owner has also connected their own Gmail and Calendar, through a separate sign-in that only works for them. Mario reads recent emails, booking emails and calendar events to make the Today page. It can’t send, change or delete them. Details of those emails and events, including up to 1,500 characters of each recent email, are sent to Claude, an AI service from Anthropic, which chooses what to show, answers questions and writes draft replies.
 
-When you open a boarding pass, ticket, hotel voucher or other booking email in Mario, the server reads that email and its PDFs from Gmail and passes them to your phone. The server doesn’t keep a copy, and this doesn’t go to Claude. The phone keeps an encrypted copy, so that it opens without a connection, and deletes it about 30 days after the booking.
+When you open a boarding pass, ticket, hotel voucher or any other email in Mario, the server reads that email and its PDFs from Gmail and passes them to your phone. The server doesn’t keep a copy of what it passes on, and opening an email doesn’t send it to Claude. The phone keeps an encrypted copy, so that it opens without a connection. It deletes a booking’s email about 30 days after the booking, and any other email after about 30 days.
 
 ### Finding papers
 
