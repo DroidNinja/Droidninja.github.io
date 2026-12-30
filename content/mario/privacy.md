@@ -35,10 +35,18 @@ When you open a boarding pass, ticket, hotel voucher or other booking email in M
 So that you can find your papers quickly, Mario’s server also looks through the last five years of that Gmail for bills, receipts, insurance, warranties, statements, tickets and other papers. This doesn’t go to Claude.
 
 - **What the server keeps:** each paper’s title, sender, date and file names, and the amount and the due or expiry date if the email gives them. For bills, receipts, insurance and warranties it also keeps up to 6,000 characters of the email’s text, to search in. It doesn’t open PDFs for this.
-- **What it leaves out:** emails with sign-in codes, and card, Aadhaar and PAN numbers that it recognises. An ID, such as a passport, is listed only by its kind, sender and date.
+- **What it leaves out:** adverts and other emails that aren’t papers as far as it can tell, emails with sign-in codes, and card, Aadhaar and PAN numbers that it recognises. An ID, such as a passport, is listed only by its kind, sender and date.
 - **When you search:** the words go to Mario’s server. The vault is searched on the phone, and nothing found there is sent.
 - **What the phone keeps:** an encrypted copy of the list, without the emails’ text. When you open a paper, the server passes it on from Gmail as described above, and the phone keeps an encrypted copy for about 30 days. It keeps no copy of an ID.
 - **When it goes:** a paper leaves the server’s list soon after its email is deleted from Gmail.
+
+## Alerts and reminders
+
+Mario can show notifications for bills, flights, papers that end, vault documents that expire, and reminders you set. The phone works these out itself from what it already has. This doesn’t go to Claude.
+
+- **New dates:** while the app is closed, the phone asks Mario’s server for newer dates about every six hours.
+- **Vault documents and reminders:** their dates stay on the phone. An alert about a vault document gives only the day it expires, not which document it is.
+- **On the lock screen:** an alert can show a bill’s name, a flight or a paper’s title, but not an amount. You can hide this in Android’s notification settings.
 
 ## Chat
 
