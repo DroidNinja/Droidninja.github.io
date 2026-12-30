@@ -30,6 +30,16 @@ Mario’s owner has also connected their own Gmail and Calendar, through a separ
 
 When you open a boarding pass, ticket, hotel voucher or other booking email in Mario, the server reads that email and its PDFs from Gmail and passes them to your phone. The server doesn’t keep a copy, and this doesn’t go to Claude. The phone keeps an encrypted copy, so that it opens without a connection, and deletes it about 30 days after the booking.
 
+### Finding papers
+
+So that you can find your papers quickly, Mario’s server also looks through the last five years of that Gmail for bills, receipts, insurance, warranties, statements, tickets and other papers. This doesn’t go to Claude.
+
+- **What the server keeps:** each paper’s title, sender, date and file names, and the amount and the due or expiry date if the email gives them. For bills, receipts, insurance and warranties it also keeps up to 6,000 characters of the email’s text, to search in. It doesn’t open PDFs for this.
+- **What it leaves out:** emails with sign-in codes, and card, Aadhaar and PAN numbers that it recognises. An ID, such as a passport, is listed only by its kind, sender and date.
+- **When you search:** the words go to Mario’s server. The vault is searched on the phone, and nothing found there is sent.
+- **What the phone keeps:** an encrypted copy of the list, without the emails’ text. When you open a paper, the server passes it on from Gmail as described above, and the phone keeps an encrypted copy for about 30 days. It keeps no copy of an ID.
+- **When it goes:** a paper leaves the server’s list soon after its email is deleted from Gmail.
+
 ## Chat
 
 - **Web search:** Mario searches the web only when you turn on web search for a question or tap “Search the web”. A separate Claude then gets those words and the time in India. It isn’t given your emails, calendar, files or earlier chat.
